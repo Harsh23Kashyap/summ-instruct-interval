@@ -1,0 +1,17 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["study-047-bench"],
+  "steps": [
+    {"name": "choose 350M", "actions": [{"click": "[data-size='350M']"}], "expect": [{"text": ["#evidence", "1\\.977"]}, {"text": ["#evidence", "97 of 100"]}]},
+    {"name": "compare with 175B", "actions": [{"select": ["#compare", "175B"]}], "expect": [{"text": ["#compare-result", "0\\.410"]}, {"text": ["#compare-result", "no"]}]},
+    {"name": "choose 175B and compare 6.7B", "actions": [{"click": "[data-size='175B']"}, {"select": ["#compare", "6.7B"]}], "expect": [{"text": ["#evidence", "sets D"]}, {"text": ["#compare-result", "yes"]}]},
+    {"name": "open methods and limits", "actions": [{"click": "details:nth-of-type(4) summary"}], "expect": [{"visible": "details:nth-of-type(4) p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}, {"text": ["#playstate", "all steps shown"]}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "colorSchemes": ["dark"],
+  "export": {"before": [{"click": "[data-size='6.7B']"}], "trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "minTabStops": 8
+}

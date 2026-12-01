@@ -1,0 +1,6 @@
+# Axis tick labels on the gain ruler (Likert points); structural, not results
+0.5
+1
+1.5
+2
+2.5

@@ -1,0 +1,527 @@
+{
+ "dataset": "cnndm",
+ "input_sha256": "5f9936bb9c09877f758605a1767031d547db8edfd45ab1f93608a0fd6f56b56c",
+ "cells": [
+  {
+   "model": "openai_ada (0 shot)",
+   "row": "0-shot GPT-3 (350M)",
+   "aspect": "faithfulness",
+   "ours": 0.29333333333333333,
+   "reported": 0.29,
+   "abs_diff": 0.003333333333333355,
+   "match": true
+  },
+  {
+   "model": "openai_ada (0 shot)",
+   "row": "0-shot GPT-3 (350M)",
+   "aspect": "coherence",
+   "ours": 1.9233333333333333,
+   "reported": 1.92,
+   "abs_diff": 0.0033333333333334103,
+   "match": true
+  },
+  {
+   "model": "openai_ada (0 shot)",
+   "row": "0-shot GPT-3 (350M)",
+   "aspect": "relevance",
+   "ours": 1.8433333333333333,
+   "reported": 1.84,
+   "abs_diff": 0.0033333333333331883,
+   "match": true
+  },
+  {
+   "model": "openai_curie (0 shot)",
+   "row": "0-shot GPT-3 (6.7B)",
+   "aspect": "faithfulness",
+   "ours": 0.2866666666666667,
+   "reported": 0.29,
+   "abs_diff": 0.0033333333333332993,
+   "match": true
+  },
+  {
+   "model": "openai_curie (0 shot)",
+   "row": "0-shot GPT-3 (6.7B)",
+   "aspect": "coherence",
+   "ours": 1.7666666666666666,
+   "reported": 1.77,
+   "abs_diff": 0.0033333333333334103,
+   "match": true
+  },
+  {
+   "model": "openai_curie (0 shot)",
+   "row": "0-shot GPT-3 (6.7B)",
+   "aspect": "relevance",
+   "ours": 1.9333333333333333,
+   "reported": 1.93,
+   "abs_diff": 0.0033333333333334103,
+   "match": true
+  },
+  {
+   "model": "openai_davinci (0 shot)",
+   "row": "0-shot GPT-3 (175B)",
+   "aspect": "faithfulness",
+   "ours": 0.7633333333333333,
+   "reported": 0.76,
+   "abs_diff": 0.0033333333333332993,
+   "match": true
+  },
+  {
+   "model": "openai_davinci (0 shot)",
+   "row": "0-shot GPT-3 (175B)",
+   "aspect": "coherence",
+   "ours": 2.6466666666666665,
+   "reported": 2.65,
+   "abs_diff": 0.0033333333333334103,
+   "match": true
+  },
+  {
+   "model": "openai_davinci (0 shot)",
+   "row": "0-shot GPT-3 (175B)",
+   "aspect": "relevance",
+   "ours": 3.5033333333333334,
+   "reported": 3.5,
+   "abs_diff": 0.0033333333333334103,
+   "match": true
+  },
+  {
+   "model": "openai_text-ada-001 (0 shot)",
+   "row": "0-shot Ada Instruct v1",
+   "aspect": "faithfulness",
+   "ours": 0.88,
+   "reported": 0.88,
+   "abs_diff": 0.0,
+   "match": true
+  },
+  {
+   "model": "openai_text-ada-001 (0 shot)",
+   "row": "0-shot Ada Instruct v1",
+   "aspect": "coherence",
+   "ours": 4.02,
+   "reported": 4.02,
+   "abs_diff": 0.0,
+   "match": true
+  },
+  {
+   "model": "openai_text-ada-001 (0 shot)",
+   "row": "0-shot Ada Instruct v1",
+   "aspect": "relevance",
+   "ours": 4.26,
+   "reported": 4.26,
+   "abs_diff": 0.0,
+   "match": true
+  },
+  {
+   "model": "openai_text-curie-001 (0 shot)",
+   "row": "0-shot Curie Instruct v1",
+   "aspect": "faithfulness",
+   "ours": 0.9666666666666667,
+   "reported": 0.97,
+   "abs_diff": 0.0033333333333332993,
+   "match": true
+  },
+  {
+   "model": "openai_text-curie-001 (0 shot)",
+   "row": "0-shot Curie Instruct v1",
+   "aspect": "coherence",
+   "ours": 4.243333333333333,
+   "reported": 4.24,
+   "abs_diff": 0.0033333333333329662,
+   "match": true
+  },
+  {
+   "model": "openai_text-curie-001 (0 shot)",
+   "row": "0-shot Curie Instruct v1",
+   "aspect": "relevance",
+   "ours": 4.586666666666667,
+   "reported": 4.59,
+   "abs_diff": 0.0033333333333329662,
+   "match": true
+  },
+  {
+   "model": "openai_text-davinci-002 (0 shot)",
+   "row": "0-shot Davinci Instruct v2",
+   "aspect": "faithfulness",
+   "ours": 0.9933333333333333,
+   "reported": 0.99,
+   "abs_diff": 0.0033333333333332993,
+   "match": true
+  },
+  {
+   "model": "openai_text-davinci-002 (0 shot)",
+   "row": "0-shot Davinci Instruct v2",
+   "aspect": "coherence",
+   "ours": 4.153333333333333,
+   "reported": 4.15,
+   "abs_diff": 0.0033333333333329662,
+   "match": true
+  },
+  {
+   "model": "openai_text-davinci-002 (0 shot)",
+   "row": "0-shot Davinci Instruct v2",
+   "aspect": "relevance",
+   "ours": 4.6,
+   "reported": 4.6,
+   "abs_diff": 0.0,
+   "match": true
+  },
+  {
+   "model": "anthropic_stanford-online-all-v4-s3",
+   "row": "5-shot Anthropic-LM (52B)",
+   "aspect": "faithfulness",
+   "ours": 0.94,
+   "reported": 0.94,
+   "abs_diff": 0.0,
+   "match": true
+  },
+  {
+   "model": "anthropic_stanford-online-all-v4-s3",
+   "row": "5-shot Anthropic-LM (52B)",
+   "aspect": "coherence",
+   "ours": 3.88,
+   "reported": 3.88,
+   "abs_diff": 0.0,
+   "match": true
+  },
+  {
+   "model": "anthropic_stanford-online-all-v4-s3",
+   "row": "5-shot Anthropic-LM (52B)",
+   "aspect": "relevance",
+   "ours": 4.33,
+   "reported": 4.33,
+   "abs_diff": 0.0,
+   "match": true
+  },
+  {
+   "model": "cohere_xlarge-20220609",
+   "row": "5-shot Cohere XL (52.4B)",
+   "aspect": "faithfulness",
+   "ours": 0.9933333333333333,
+   "reported": 0.99,
+   "abs_diff": 0.0033333333333332993,
+   "match": true
+  },
+  {
+   "model": "cohere_xlarge-20220609",
+   "row": "5-shot Cohere XL (52.4B)",
+   "aspect": "coherence",
+   "ours": 3.4166666666666665,
+   "reported": 3.42,
+   "abs_diff": 0.0033333333333334103,
+   "match": true
+  },
+  {
+   "model": "cohere_xlarge-20220609",
+   "row": "5-shot Cohere XL (52.4B)",
+   "aspect": "relevance",
+   "ours": 4.48,
+   "reported": 4.48,
+   "abs_diff": 0.0,
+   "match": true
+  },
+  {
+   "model": "together_glm",
+   "row": "5-shot GLM (130B)",
+   "aspect": "faithfulness",
+   "ours": 0.94,
+   "reported": 0.94,
+   "abs_diff": 0.0,
+   "match": true
+  },
+  {
+   "model": "together_glm",
+   "row": "5-shot GLM (130B)",
+   "aspect": "coherence",
+   "ours": 3.69,
+   "reported": 3.69,
+   "abs_diff": 0.0,
+   "match": true
+  },
+  {
+   "model": "together_glm",
+   "row": "5-shot GLM (130B)",
+   "aspect": "relevance",
+   "ours": 4.243333333333333,
+   "reported": 4.24,
+   "abs_diff": 0.0033333333333329662,
+   "match": true
+  },
+  {
+   "model": "together_opt-175b",
+   "row": "5-shot OPT (175B)",
+   "aspect": "faithfulness",
+   "ours": 0.9566666666666667,
+   "reported": 0.96,
+   "abs_diff": 0.0033333333333332993,
+   "match": true
+  },
+  {
+   "model": "together_opt-175b",
+   "row": "5-shot OPT (175B)",
+   "aspect": "coherence",
+   "ours": 3.64,
+   "reported": 3.64,
+   "abs_diff": 0.0,
+   "match": true
+  },
+  {
+   "model": "together_opt-175b",
+   "row": "5-shot OPT (175B)",
+   "aspect": "relevance",
+   "ours": 4.33,
+   "reported": 4.33,
+   "abs_diff": 0.0,
+   "match": true
+  },
+  {
+   "model": "openai_ada",
+   "row": "5-shot GPT-3 (350M)",
+   "aspect": "faithfulness",
+   "ours": 0.8633333333333333,
+   "reported": 0.86,
+   "abs_diff": 0.0033333333333332993,
+   "match": true
+  },
+  {
+   "model": "openai_ada",
+   "row": "5-shot GPT-3 (350M)",
+   "aspect": "coherence",
+   "ours": 3.7333333333333334,
+   "reported": 3.73,
+   "abs_diff": 0.0033333333333334103,
+   "match": true
+  },
+  {
+   "model": "openai_ada",
+   "row": "5-shot GPT-3 (350M)",
+   "aspect": "relevance",
+   "ours": 3.85,
+   "reported": 3.85,
+   "abs_diff": 0.0,
+   "match": true
+  },
+  {
+   "model": "openai_curie",
+   "row": "5-shot GPT-3 (6.7B)",
+   "aspect": "faithfulness",
+   "ours": 0.97,
+   "reported": 0.97,
+   "abs_diff": 0.0,
+   "match": true
+  },
+  {
+   "model": "openai_curie",
+   "row": "5-shot GPT-3 (6.7B)",
+   "aspect": "coherence",
+   "ours": 3.8666666666666667,
+   "reported": 3.87,
+   "abs_diff": 0.0033333333333334103,
+   "match": true
+  },
+  {
+   "model": "openai_curie",
+   "row": "5-shot GPT-3 (6.7B)",
+   "aspect": "relevance",
+   "ours": 4.173333333333333,
+   "reported": 4.17,
+   "abs_diff": 0.0033333333333329662,
+   "match": true
+  },
+  {
+   "model": "openai_davinci",
+   "row": "5-shot GPT-3 (175B)",
+   "aspect": "faithfulness",
+   "ours": 0.9933333333333333,
+   "reported": 0.99,
+   "abs_diff": 0.0033333333333332993,
+   "match": true
+  },
+  {
+   "model": "openai_davinci",
+   "row": "5-shot GPT-3 (175B)",
+   "aspect": "coherence",
+   "ours": 3.953333333333333,
+   "reported": 3.95,
+   "abs_diff": 0.0033333333333329662,
+   "match": true
+  },
+  {
+   "model": "openai_davinci",
+   "row": "5-shot GPT-3 (175B)",
+   "aspect": "relevance",
+   "ours": 4.343333333333334,
+   "reported": 4.34,
+   "abs_diff": 0.0033333333333338544,
+   "match": true
+  },
+  {
+   "model": "openai_text-ada-001",
+   "row": "5-shot Ada Instruct v1",
+   "aspect": "faithfulness",
+   "ours": 0.8433333333333334,
+   "reported": 0.84,
+   "abs_diff": 0.0033333333333334103,
+   "match": true
+  },
+  {
+   "model": "openai_text-ada-001",
+   "row": "5-shot Ada Instruct v1",
+   "aspect": "coherence",
+   "ours": 3.84,
+   "reported": 3.84,
+   "abs_diff": 0.0,
+   "match": true
+  },
+  {
+   "model": "openai_text-ada-001",
+   "row": "5-shot Ada Instruct v1",
+   "aspect": "relevance",
+   "ours": 4.07,
+   "reported": 4.07,
+   "abs_diff": 0.0,
+   "match": true
+  },
+  {
+   "model": "openai_text-curie-001",
+   "row": "5-shot Curie Instruct v1",
+   "aspect": "faithfulness",
+   "ours": 0.9566666666666667,
+   "reported": 0.96,
+   "abs_diff": 0.0033333333333332993,
+   "match": true
+  },
+  {
+   "model": "openai_text-curie-001",
+   "row": "5-shot Curie Instruct v1",
+   "aspect": "coherence",
+   "ours": 4.296666666666667,
+   "reported": 4.3,
+   "abs_diff": 0.0033333333333329662,
+   "match": true
+  },
+  {
+   "model": "openai_text-curie-001",
+   "row": "5-shot Curie Instruct v1",
+   "aspect": "relevance",
+   "ours": 4.43,
+   "reported": 4.43,
+   "abs_diff": 0.0,
+   "match": true
+  },
+  {
+   "model": "openai_text-davinci-002",
+   "row": "5-shot Davinci Instruct v2",
+   "aspect": "faithfulness",
+   "ours": 0.98,
+   "reported": 0.98,
+   "abs_diff": 0.0,
+   "match": true
+  },
+  {
+   "model": "openai_text-davinci-002",
+   "row": "5-shot Davinci Instruct v2",
+   "aspect": "coherence",
+   "ours": 4.126666666666667,
+   "reported": 4.13,
+   "abs_diff": 0.0033333333333329662,
+   "match": true
+  },
+  {
+   "model": "openai_text-davinci-002",
+   "row": "5-shot Davinci Instruct v2",
+   "aspect": "relevance",
+   "ours": 4.49,
+   "reported": 4.49,
+   "abs_diff": 0.0,
+   "match": true
+  },
+  {
+   "model": "brio",
+   "row": "Brio",
+   "aspect": "faithfulness",
+   "ours": 0.9366666666666666,
+   "reported": 0.94,
+   "abs_diff": 0.0033333333333332993,
+   "match": true
+  },
+  {
+   "model": "brio",
+   "row": "Brio",
+   "aspect": "coherence",
+   "ours": 3.94,
+   "reported": 3.94,
+   "abs_diff": 0.0,
+   "match": true
+  },
+  {
+   "model": "brio",
+   "row": "Brio",
+   "aspect": "relevance",
+   "ours": 4.4,
+   "reported": 4.4,
+   "abs_diff": 0.0,
+   "match": true
+  },
+  {
+   "model": "pegasus",
+   "row": "Pegasus",
+   "aspect": "faithfulness",
+   "ours": 0.97,
+   "reported": 0.97,
+   "abs_diff": 0.0,
+   "match": true
+  },
+  {
+   "model": "pegasus",
+   "row": "Pegasus",
+   "aspect": "coherence",
+   "ours": 3.9266666666666667,
+   "reported": 3.93,
+   "abs_diff": 0.0033333333333334103,
+   "match": true
+  },
+  {
+   "model": "pegasus",
+   "row": "Pegasus",
+   "aspect": "relevance",
+   "ours": 4.383333333333334,
+   "reported": 4.38,
+   "abs_diff": 0.0033333333333338544,
+   "match": true
+  },
+  {
+   "model": "reference",
+   "row": "Existing references",
+   "aspect": "faithfulness",
+   "ours": 0.8366666666666667,
+   "reported": 0.84,
+   "abs_diff": 0.0033333333333332993,
+   "match": true
+  },
+  {
+   "model": "reference",
+   "row": "Existing references",
+   "aspect": "coherence",
+   "ours": 3.1966666666666668,
+   "reported": 3.2,
+   "abs_diff": 0.0033333333333334103,
+   "match": true
+  },
+  {
+   "model": "reference",
+   "row": "Existing references",
+   "aspect": "relevance",
+   "ours": 3.9366666666666665,
+   "reported": 3.94,
+   "abs_diff": 0.0033333333333334103,
+   "match": true
+  }
+ ],
+ "n_cells": 57,
+ "n_match": 57,
+ "max_abs_diff": 0.0033333333333338544,
+ "ordering_instruct_above_plain_relevance": {
+  "350M": true,
+  "6.7B": true,
+  "175B": true
+ }
+}

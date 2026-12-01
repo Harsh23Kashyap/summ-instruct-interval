@@ -1,0 +1,24 @@
+{
+ "pairs": [
+  {"name": "light body text on paper", "fg": "#1f1c18", "bg": "#f6f2ea", "kind": "text"},
+  {"name": "light body text on sheet", "fg": "#1f1c18", "bg": "#fffdf8", "kind": "text"},
+  {"name": "light muted text on paper", "fg": "#5b554b", "bg": "#f6f2ea", "kind": "text"},
+  {"name": "light muted text on sheet", "fg": "#5b554b", "bg": "#fffdf8", "kind": "text"},
+  {"name": "light accent ink text on sheet", "fg": "#9a2a62", "bg": "#fffdf8", "kind": "text"},
+  {"name": "light accent ink text on paper", "fg": "#9a2a62", "bg": "#f6f2ea", "kind": "text"},
+  {"name": "light accent mark on sheet", "fg": "#d14b8f", "bg": "#fffdf8", "kind": "ui"},
+  {"name": "light gain bar on sheet", "fg": "#3b3630", "bg": "#fffdf8", "kind": "ui"},
+  {"name": "light control border on sheet", "fg": "#8a8274", "bg": "#fffdf8", "kind": "ui"},
+  {"name": "light focus ring on paper", "fg": "#9a2a62", "bg": "#f6f2ea", "kind": "ui"},
+  {"name": "light selected control text", "fg": "#fffdf8", "bg": "#9a2a62", "kind": "text"},
+  {"name": "dark body text on paper", "fg": "#ece6db", "bg": "#171512", "kind": "text"},
+  {"name": "dark body text on sheet", "fg": "#ece6db", "bg": "#221f1b", "kind": "text"},
+  {"name": "dark muted text on sheet", "fg": "#b5ac9e", "bg": "#221f1b", "kind": "text"},
+  {"name": "dark muted text on paper", "fg": "#b5ac9e", "bg": "#171512", "kind": "text"},
+  {"name": "dark accent ink text on sheet", "fg": "#f08cbe", "bg": "#221f1b", "kind": "text"},
+  {"name": "dark accent mark on sheet", "fg": "#e0609f", "bg": "#221f1b", "kind": "ui"},
+  {"name": "dark gain bar on sheet", "fg": "#d8d0c2", "bg": "#221f1b", "kind": "ui"},
+  {"name": "dark control border on sheet", "fg": "#8f8679", "bg": "#221f1b", "kind": "ui"},
+  {"name": "dark selected control text", "fg": "#171512", "bg": "#f08cbe", "kind": "text"}
+ ]
+}

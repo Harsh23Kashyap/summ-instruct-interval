@@ -1,0 +1,84 @@
+{
+  "paper": {
+    "title": "Benchmarking Large Language Models for News Summarization",
+    "version": "arXiv v1 (2301.13848); journal version TACL 2024, DOI 10.1162/tacl_a_00632",
+    "url": "https://arxiv.org/abs/2301.13848",
+    "pdf_sha256": "9967e74224089e57fd4078e952666a2d1a4c6be01c0430addb91b24e87398f10"
+  },
+  "depth": "express",
+  "sections_read": [
+    "Abstract",
+    "1 Introduction",
+    "2 Background and Related Work",
+    "3 Human Evaluation on News Summarization Benchmarks (3.1 Experimental Setup, 3.2 Evaluation Results, 3.3 Understanding Automatic Metrics)",
+    "Table 1 model list",
+    "Table 2 human evaluation results",
+    "Table 3 system-level Kendall tau",
+    "Figure 3 Rouge-L vs relevance",
+    "5 Discussion",
+    "6 Conclusion"
+  ],
+  "pages_total": 14,
+  "pages_read": 8,
+  "pages_skimmed": 6,
+  "pages_read_list": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10
+  ],
+  "pages_skimmed_list": [
+    7,
+    8,
+    11,
+    12,
+    13,
+    14
+  ],
+  "figures_total": 6,
+  "figures_inspected": [
+    "Table 2 (page 4, rendered image and LaTeX source)",
+    "Table 3 (page 6, rendered image and LaTeX source)",
+    "Figure 3 (page 6, rendered image)"
+  ],
+  "code": {
+    "repo": "https://github.com/Tiiiger/benchmark_llm_summarization",
+    "commit": "4e87890ed070c7db3dd5c1125adb5bde0ccd2eb1",
+    "license": "none stated (no LICENSE file)",
+    "files_read": [
+      {
+        "path": "README.md",
+        "lines": 55
+      },
+      {
+        "path": "likert_evaluation_results.json",
+        "lines": 0
+      }
+    ]
+  },
+  "excluded": [
+    {
+      "path": "pairwise_evaluation_results.json",
+      "reason": "Section 4 writer comparison is not the reproduced result"
+    },
+    {
+      "path": "writer_summaries.json",
+      "reason": "Section 4 only"
+    },
+    {
+      "path": ".idea/",
+      "reason": "IDE project files, no content"
+    }
+  ],
+  "open_questions": [
+    "Footnote 4 says zero-shot GPT-3 350M was omitted from human evaluation, yet Table 2 reports a zero-shot GPT-3 (350M) row and the release has 'openai_ada (0 shot)' ratings for both datasets. Which is right?",
+    "Table 3 does not state how many systems enter each Kendall tau (19 CNN/DM settings including reference, 18 XSUM in the release) or whether the reference row is included.",
+    "Rouge-L for Table 3 is computed against which reference per article, and with which tokenizer and stemming setting? Not stated in Section 3.3.",
+    "Table 2 bolding uses a significance test that the paper does not name.",
+    "The README describes .jsonl files but the release files are .json lists; the field 'annotation_id' in the README is 'annotator_id' in the data."
+  ]
+}

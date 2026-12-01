@@ -1,0 +1,220 @@
+{
+ "validator": "validate/validate_extension.py",
+ "inputs": {
+  "results/extension-a1/result.json": "b45e5857e31a719fdba739a3332861b7dc6ef9076538243fce64955e791e9b16",
+  "cache/repos/benchmark_llm_summarization/likert_evaluation_results.json": "5f9936bb9c09877f758605a1767031d547db8edfd45ab1f93608a0fd6f56b56c"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "input data sha256 matches PROTOCOL.md",
+   "ok": true,
+   "detail": "5f9936bb9c09877f758605a1767031d547db8edfd45ab1f93608a0fd6f56b56c"
+  },
+  {
+   "name": "cohort size is 100 articles",
+   "ok": true,
+   "detail": "reported 100, recomputed 100"
+  },
+  {
+   "name": "exactly 3 ratings per article in all 6 settings",
+   "ok": true,
+   "detail": "{\"openai_ada (0 shot)\": [3], \"openai_curie (0 shot)\": [3], \"openai_davinci (0 shot)\": [3], \"openai_text-ada-001 (0 shot)\": [3], \"openai_text-curie-001 (0 shot)\": [3], \"openai_text-davinci-002 (0 shot)\": [3]}"
+  },
+  {
+   "name": "identity D = min(G_s) - S (reported values)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "identity G_s equals mechanism gap_all",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "identity n_single + n_multi + n_empty = 100",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "identity S equals the largest instruct pair |mean|",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "point D exact",
+   "ok": true,
+   "detail": "reported 0.29333333333333433, recomputed 0.29333333333333433"
+  },
+  {
+   "name": "point gaps exact",
+   "ok": true,
+   "detail": "reported {'350M': 1.9766666666666661, '6.7B': 0.953333333333334, '175B': 0.7600000000000011}, recomputed {'350M': np.float64(1.9766666666666661), '6.7B': np.float64(0.953333333333334), '175B': np.float64(0.7600000000000011)}"
+  },
+  {
+   "name": "point size_gap exact",
+   "ok": true,
+   "detail": "reported 0.4666666666666668, recomputed 0.4666666666666668"
+  },
+  {
+   "name": "bootstrap D interval exact (B=10000, seed 47)",
+   "ok": true,
+   "detail": "reported [0.02666666666666595, 0.5167500000000004], recomputed [0.02666666666666595, 0.5167500000000004]"
+  },
+  {
+   "name": "bootstrap gaps interval exact (B=10000, seed 47)",
+   "ok": true,
+   "detail": "reported {'350M': [1.686666666666667, 2.256666666666667], '6.7B': [0.7133333333333334, 1.1933333333333334], '175B': [0.5766666666666662, 0.9533333333333345]}, recomputed {'350M': [1.686666666666667, 2.256666666666667], '6.7B': [0.7133333333333334, 1.1933333333333334], '175B': [0.5766666666666662, 0.9533333333333345]}"
+  },
+  {
+   "name": "bootstrap size_gap interval exact (B=10000, seed 47)",
+   "ok": true,
+   "detail": "reported [0.3033333333333337, 0.643333333333334], recomputed [0.3033333333333337, 0.643333333333334]"
+  },
+  {
+   "name": "bootstrap B and seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D point inside its interval",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "verdict follows the decision rule",
+   "ok": true,
+   "detail": "recomputed supported"
+  },
+  {
+   "name": "nonzero-difference counts",
+   "ok": true,
+   "detail": "{\"350M\": 97, \"6.7B\": 86, \"175B\": 87}"
+  },
+  {
+   "name": "instruct size pairs (mean, 90% interval, equivalence)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "count missing_summary_rows",
+   "ok": true,
+   "detail": "{\"openai_ada (0 shot)\": 9, \"openai_curie (0 shot)\": 15, \"openai_davinci (0 shot)\": 0, \"openai_text-ada-001 (0 shot)\": 0, \"openai_text-curie-001 (0 shot)\": 0, \"openai_text-davinci-002 (0 shot)\": 0}"
+  },
+  {
+   "name": "count empty_summary_articles",
+   "ok": true,
+   "detail": "{\"openai_ada (0 shot)\": 3, \"openai_curie (0 shot)\": 5, \"openai_davinci (0 shot)\": 0, \"openai_text-ada-001 (0 shot)\": 0, \"openai_text-curie-001 (0 shot)\": 0, \"openai_text-davinci-002 (0 shot)\": 0}"
+  },
+  {
+   "name": "single-sentence rates (independent regex)",
+   "ok": true,
+   "detail": "{\"openai_ada (0 shot)\": 0.37, \"openai_curie (0 shot)\": 0.35, \"openai_davinci (0 shot)\": 0.06, \"openai_text-ada-001 (0 shot)\": 0.35, \"openai_text-curie-001 (0 shot)\": 0.63, \"openai_text-davinci-002 (0 shot)\": 1.0}"
+  },
+  {
+   "name": "mechanism split counts and gaps (independent regex)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mechanism rule count and decision",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort keys are the first 100 by sha256, ascending",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seeds 1 to 5: every interval end within 0.03 of seed 47",
+   "ok": true,
+   "detail": "{\"1\": 0.0067, \"2\": 0.0067, \"3\": 0.0134, \"4\": 0.01, \"5\": 0.0133}"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: plain 6.7B articles rotated by one against the others",
+   "rejected": true
+  },
+  {
+   "name": "reorder: D interval ends swapped in the result",
+   "rejected": true
+  },
+  {
+   "name": "score change: one raw relevance rating moved by 1",
+   "rejected": true
+  },
+  {
+   "name": "score change: reported D raised by 0.01",
+   "rejected": true
+  },
+  {
+   "name": "membership change: one cohort article removed",
+   "rejected": true
+  },
+  {
+   "name": "membership change: one article moved from multi to single (175B)",
+   "rejected": true
+  },
+  {
+   "name": "label flip: plain and instruct 350M swapped in raw data",
+   "rejected": true
+  },
+  {
+   "name": "label flip: verdict changed to inconclusive",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.29333333333333433,
+  "primary_interval_95": [
+   0.02666666666666595,
+   0.5167500000000004
+  ],
+  "gaps": {
+   "350M": 1.9766666666666661,
+   "6.7B": 0.953333333333334,
+   "175B": 0.7600000000000011
+  },
+  "size_gap": 0.4666666666666668,
+  "verdict": "supported",
+  "seed_check": {
+   "1": {
+    "D": [
+     0.020000000000000462,
+     0.516666666666667
+    ],
+    "max_end_diff_vs_seed47": 0.0066666666666663765
+   },
+   "2": {
+    "D": [
+     0.023333333333333872,
+     0.5199999999999996
+    ],
+    "max_end_diff_vs_seed47": 0.0066666666666659324
+   },
+   "3": {
+    "D": [
+     0.013249999999998693,
+     0.516666666666667
+    ],
+    "max_end_diff_vs_seed47": 0.013416666666667257
+   },
+   "4": {
+    "D": [
+     0.016666666666665275,
+     0.5133333333333345
+    ],
+    "max_end_diff_vs_seed47": 0.010000000000000675
+   },
+   "5": {
+    "D": [
+     0.013333333333333641,
+     0.520083333333333
+    ],
+    "max_end_diff_vs_seed47": 0.013333333333332309
+   }
+  }
+ }
+}

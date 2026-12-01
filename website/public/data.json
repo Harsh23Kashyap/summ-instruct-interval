@@ -1,0 +1,242 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "On XSUM zero-shot relevance ratings for 100 of 100 articles, the smallest instruction-tuning gain is larger than the largest size difference among the instruction-tuned models: D = 0.293 Likert points, 95% interval 0.027 to 0.517.",
+   "display_values": [
+    "100",
+    "0.293",
+    "95%",
+    "0.027",
+    "0.517"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The lower bound is above 0, so the sealed decision rule says supported, by a thin margin of 0.027.",
+   "display_values": [
+    "0",
+    "0.027"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Instruction-tuning gain over the plain model of the same size: 1.977 at 350M, 0.953 at 6.7B, 0.760 at 175B.",
+   "display_values": [
+    "1.977",
+    "350M",
+    "0.953",
+    "6.7B",
+    "0.760",
+    "175B"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "The largest size difference among instruction-tuned models is 0.467 (95% interval 0.303 to 0.643), and 175B vs 6.7B is equivalent within 0.30 (90% interval -0.160 to 0.043).",
+   "display_values": [
+    "0.467",
+    "95%",
+    "0.303",
+    "0.643",
+    "175B",
+    "6.7B",
+    "0.30",
+    "90%",
+    "-0.160",
+    "0.043"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "The pipeline rebuilt 57 of 57 Table 2 cells on CNN/DM within 0.005 before the extension ran.",
+   "display_values": [
+    "57",
+    "2",
+    "0.005"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "Our format mechanism was not supported: the gain was smaller on single-sentence plain outputs at 1 of 3 sizes, and the rule needed 2.",
+   "display_values": [
+    "1",
+    "3",
+    "2"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "24 of 600 XSUM summary rows are empty in the release, which crashed the first sealed runner; an amendment handled them without touching the primary endpoint.",
+   "display_values": [
+    "24",
+    "600"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "An independent validator passed 25 of 25 checks and rejected 8 of 8 planted corruptions; a clean rerun matched 508 of 508 fields exactly.",
+   "display_values": [
+    "25",
+    "8",
+    "508"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "Seeds 1 to 5 move the interval ends of D by at most 0.0134, and every lower bound stays above 0.",
+   "display_values": [
+    "1",
+    "5",
+    "0.0134",
+    "0"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "Per size on XSUM zero-shot relevance (100 articles each): gain 95% intervals 1.687 to 2.257 at 350M, 0.713 to 1.193 at 6.7B, 0.577 to 0.953 at 175B; nonzero differences on 97, 86 and 87 of 100 articles; plain outputs empty on 3, 5 and 0 articles; single-sentence rate plain 0.37, 0.35, 0.06 and instruction-tuned 0.35, 0.63, 1.00; gain on single vs multi-sentence plain outputs 2.351 (37) vs 1.733 (60), 0.752 (35) vs 0.878 (60), 0.889 (6) vs 0.752 (94).",
+   "display_values": [
+    "100",
+    "95%",
+    "1.687",
+    "2.257",
+    "0.713",
+    "1.193",
+    "0.577",
+    "0.953",
+    "97",
+    "86",
+    "87",
+    "3",
+    "5",
+    "0",
+    "0.37",
+    "0.35",
+    "0.06",
+    "0.63",
+    "1.00",
+    "2.351",
+    "37",
+    "1.733",
+    "60",
+    "0.752",
+    "35",
+    "0.878",
+    "0.889",
+    "6",
+    "94"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "Instruction-tuned size pairs on XSUM zero-shot relevance, mean difference with 90% interval: 6.7B minus 350M 0.467 (0.320 to 0.613), 175B minus 350M 0.410 (0.273 to 0.557), 175B minus 6.7B -0.057 (-0.160 to 0.043); only the last is equivalent within 0.30.",
+   "display_values": [
+    "0.467",
+    "90%",
+    "0.320",
+    "0.613",
+    "0.410",
+    "0.273",
+    "0.557",
+    "-0.057",
+    "-0.160",
+    "0.043",
+    "0.30"
+   ]
+  }
+ ],
+ "n_articles": 100,
+ "D": 0.29333333333333433,
+ "D_ci95": [
+  0.02666666666666595,
+  0.5167500000000004
+ ],
+ "size_gap": 0.4666666666666668,
+ "size_gap_ci95": [
+  0.3033333333333337,
+  0.643333333333334
+ ],
+ "verdict": "supported",
+ "sizes": [
+  {
+   "size": "350M",
+   "gain": 1.9766666666666661,
+   "gain_ci95": [
+    1.686666666666667,
+    2.256666666666667
+   ],
+   "nonzero": 97,
+   "empty_plain": 3,
+   "single_rate_plain": 0.37,
+   "single_rate_instruct": 0.35,
+   "n_single": 37,
+   "gain_single": 2.3513513513513518,
+   "n_multi": 60,
+   "gain_multi": 1.7333333333333334
+  },
+  {
+   "size": "6.7B",
+   "gain": 0.953333333333334,
+   "gain_ci95": [
+    0.7133333333333334,
+    1.1933333333333334
+   ],
+   "nonzero": 86,
+   "empty_plain": 5,
+   "single_rate_plain": 0.35,
+   "single_rate_instruct": 0.63,
+   "n_single": 35,
+   "gain_single": 0.7523809523809524,
+   "n_multi": 60,
+   "gain_multi": 0.8777777777777778
+  },
+  {
+   "size": "175B",
+   "gain": 0.7600000000000011,
+   "gain_ci95": [
+    0.5766666666666662,
+    0.9533333333333345
+   ],
+   "nonzero": 87,
+   "empty_plain": 0,
+   "single_rate_plain": 0.06,
+   "single_rate_instruct": 1.0,
+   "n_single": 6,
+   "gain_single": 0.8888888888888888,
+   "n_multi": 94,
+   "gain_multi": 0.7517730496453902
+  }
+ ],
+ "pairs": [
+  {
+   "pair": "6.7B-350M",
+   "mean": 0.46666666666666673,
+   "ci90": [
+    0.32,
+    0.6133333333333334
+   ],
+   "equivalent": false
+  },
+  {
+   "pair": "175B-350M",
+   "mean": 0.41,
+   "ci90": [
+    0.27333333333333326,
+    0.5566666666666666
+   ],
+   "equivalent": false
+  },
+  {
+   "pair": "175B-6.7B",
+   "mean": -0.056666666666666685,
+   "ci90": [
+    -0.16,
+    0.04333333333333331
+   ],
+   "equivalent": true
+  }
+ ],
+ "data_sha256": "5cfa461dc453e781cb8c70cc23aaad5c2e66878fe078c11a8ac1e5740cce4cf0"
+}

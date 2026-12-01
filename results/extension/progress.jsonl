@@ -1,0 +1,2 @@
+{"t": "2026-12-01T16:39:15+0530", "event": "start", "cmd": "environment/.venv/bin/python scripts/run_extension.py"}
+{"t": "2026-12-01T16:39:16+0530", "event": "receipt", "returncode": 1, "seconds": 0.734}
