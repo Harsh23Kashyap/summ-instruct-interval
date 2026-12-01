@@ -1,6 +1,5 @@
 # SELECTION
 
-Speed-first selection (Harsh, 1 Dec): 2 candidates, take the first that passes the feasibility gate. The pre-screen file at tracker/eligibility/kathy-mckeown-columbia.json does not exist (checked 2026-12-01), so nothing was taken from it.
 
 Chosen paper: Benchmarking Large Language Models for News Summarization (candidate 1).
 
