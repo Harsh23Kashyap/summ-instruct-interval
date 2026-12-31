@@ -79,7 +79,7 @@ function render(d: Study): void {
   app.innerHTML = `
   <section class="lead" aria-labelledby="q">
     <div class="lead-text">
-      <h1 id="q">What mattered more for these news summaries?</h1>
+      <h1 id="q">Did instruction tuning matter more than model size?</h1>
       <p><strong>What the paper reported.</strong> Human raters scored instruction-tuned GPT-3 summaries higher than summaries from the corresponding plain models. The authors found that tuning mattered more than model size for zero-shot summarization.</p>
       <p class="finding"><strong>What we found, XSUM zero-shot relevance.</strong> ${claim(d, "C1")} ${claim(d, "C2")}</p>
       <p><strong>Control.</strong> Each instruction-tuned model is paired with the plain GPT-3 model of the same size on the same ${d.n_articles} articles, prompt and rater pool.</p>
@@ -98,20 +98,20 @@ function render(d: Study): void {
     <section class="sheet" aria-labelledby="paper-h">
       <h2 id="paper-h">The paper, and our replay of its CNN/DM Table 2</h2>
       <p class="label">Benchmarking Large Language Models for News Summarization, Zhang, Ladhak, Durmus, Liang, McKeown and Hashimoto, TACL 2024</p>
-      <h3>What it set out to do</h3>
+      <h3>Why collect human ratings?</h3>
       <p>Measure how good large language model news summaries really are by collecting fresh human ratings, because the reference summaries in standard datasets are themselves weak.</p>
-      <h3>Method in plain terms</h3>
+      <h3>How the summaries were rated</h3>
       <p>Crowd workers rated each model's summaries of news articles from CNN/DM and XSUM for faithfulness, coherence and relevance on a Likert scale. Settings include plain and instruction-tuned GPT-3 models at several sizes, prompted zero-shot or with examples.</p>
       <h3>What we reproduced, CNN/DM</h3>
       <p>${claim(d, "C5")} This is a released-output replay: we recomputed the means from the released ratings; we did not collect new ratings.</p>
     </section>
     <section class="sheet" aria-labelledby="ours-h">
       <h2 id="ours-h">Our study: XSUM zero-shot relevance, ${d.n_articles} articles</h2>
-      <h3>The extension, measured</h3>
+      <h3>How tuning gains compared with size differences</h3>
       <p>The paper compares means. We asked whether the smallest instruction-tuning gain beats the largest size difference once the ${d.n_articles} articles are resampled. ${claim(d, "C3")} ${claim(d, "C4")}</p>
       <h3>Our format check, XSUM plain outputs</h3>
       <p>${claim(d, "C6")} So these ratings do not show that the gain comes from plain models writing more than the one sentence XSUM asks for.</p>
-      <h3>What went wrong on the way</h3>
+      <h3>How the study handled empty summaries</h3>
       <p>${claim(d, "C7")}</p>
       <h3>Checks</h3>
       <p>${claim(d, "C8")} ${claim(d, "C9")}</p>
