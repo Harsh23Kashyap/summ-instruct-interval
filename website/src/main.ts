@@ -79,16 +79,16 @@ function render(d: Study): void {
   app.innerHTML = `
   <section class="lead" aria-labelledby="q">
     <div class="lead-text">
-      <h1 id="q">For zero-shot news summaries, does instruction tuning matter more than model size?</h1>
-      <p><strong>What the paper showed.</strong> In its human ratings of GPT-3 summaries, instruction-tuned models beat plain ones, and the paper concludes that instruction tuning, not model size, is the key to zero-shot summarization.</p>
+      <h1 id="q">What mattered more for these news summaries?</h1>
+      <p><strong>What the paper reported.</strong> Human raters scored instruction-tuned GPT-3 summaries higher than summaries from the corresponding plain models. The authors found that tuning mattered more than model size for zero-shot summarization.</p>
       <p class="finding"><strong>What we found, XSUM zero-shot relevance.</strong> ${claim(d, "C1")} ${claim(d, "C2")}</p>
       <p><strong>Control.</strong> Each instruction-tuned model is paired with the plain GPT-3 model of the same size on the same ${d.n_articles} articles, prompt and rater pool.</p>
       <div class="saved sheet">
-        <p class="label">Saved example: the size that sets D</p>
+        <p class="label">The smallest tuning gain</p>
         <p>At ${smallest.size} the gain is ${n(f3(smallest.gain))} (95% interval ${n(f3(smallest.gain_ci95[0]))} to ${n(f3(smallest.gain_ci95[1]))}), the shortest of the 3 bars, and it still sits above S = ${n(f3(d.size_gap))}.</p>
       </div>
       <div class="actions">
-        <a class="button primary" href="#bench">Open the size bench</a>
+        <a class="button primary" href="#bench">Compare model sizes</a>
       </div>
     </div>
     ${ruler(d, selected)}
@@ -141,7 +141,7 @@ function render(d: Study): void {
           <button type="button" id="play">Play</button>
           <button type="button" id="pause">Pause</button>
           <button type="button" id="reset">Reset</button>
-          <span id="playstate" class="label">paused</span>
+          <span id="playstate" class="label" role="status">paused</span>
         </div>
         <div class="actions"><button type="button" class="primary" id="export">Export comparison record</button></div>
         <p class="label">The record carries the package version, the data sha256 and claim ids; <span class="num">tools/check_export.py</span> checks it against data.json.</p>

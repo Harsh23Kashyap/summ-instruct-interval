@@ -2,6 +2,9 @@
 
 This project reuses the human ratings released with "Benchmarking Large Language Models for News Summarization" (Zhang, Ladhak, Durmus, Liang, McKeown, Hashimoto; arXiv 2301.13848 v1, TACL 2024) and asks one question: on XSUM, does the paper's reading that instruction tuning matters more than model size survive an article-level confidence interval?
 
+- [Live study and model comparison](https://harsh23kashyap.github.io/summ-instruct-interval/)
+- [GitHub repository](https://github.com/Harsh23Kashyap/summ-instruct-interval)
+
 ## Finding
 
 On zero-shot relevance ratings for 100 of 100 XSUM articles, the smallest instruction-tuning gain is larger than the largest size difference among the instruction-tuned models. D = 0.293 Likert points, 95% article-clustered bootstrap interval 0.027 to 0.517 (B = 10,000, seed 47). The sealed decision rule calls this "supported", by a thin margin: the lower bound is 0.027 from 0.
@@ -51,4 +54,4 @@ Commands run from this folder.
 
 Our code is MIT (LICENSE). Data sources and their terms are in DATA_AND_LICENSES.md; third-party credits are in THIRD_PARTY_NOTICES.md.
 
-Written with AI assistance; every number was checked against the saved outputs. This is an independent study, not affiliated with or endorsed by the paper's authors or their institutions.
+This independent study has no affiliation with or endorsement from the paper’s authors or their institutions.
